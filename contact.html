@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>צור קשר | ProWash Premium Car Care</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚗</text></svg>">
+</head>
+<body>
+
+<!-- HEADER -->
+<header id="main-header">
+  <div class="container">
+    <nav>
+      <a href="index.html" class="logo">
+        <div class="logo-icon">🚗</div>
+        <div class="logo-text">
+          <span class="logo-name">ProWash</span>
+          <span class="logo-sub">Premium Car Care</span>
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">בית</a></li>
+        <li><a href="products.html">מוצרים</a></li>
+        <li><a href="about.html">אודות</a></li>
+        <li><a href="contact.html" class="active">צור קשר</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="cart-btn" id="open-cart">
+          <span>🛒</span><span>עגלה</span>
+          <span class="cart-count" style="display:none">0</span>
+        </button>
+        <a href="products.html" class="btn btn-primary" style="padding:10px 20px;font-size:14px">לחנות</a>
+        <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<div class="mobile-overlay" id="mobile-overlay"></div>
+<nav class="mobile-nav" id="mobile-nav">
+  <a href="index.html">🏠 בית</a>
+  <a href="products.html">🛍️ מוצרים</a>
+  <a href="about.html">ℹ️ אודות</a>
+  <a href="contact.html" class="active">📞 צור קשר</a>
+</nav>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="container">
+    <div class="badge badge-orange" style="margin-bottom:16px">דבר איתנו</div>
+    <h1>צור <span class="text-orange">קשר</span></h1>
+    <p>שאלה? ייעוץ? בעיה? אנחנו כאן — ועונים תוך שעה</p>
+  </div>
+</div>
+
+<!-- CONTACT LAYOUT -->
+<div class="container">
+  <div class="contact-layout">
+
+    <!-- LEFT: INFO -->
+    <div>
+      <div class="contact-info-box">
+        <div class="contact-info-title">פרטי יצירת קשר</div>
+
+        <div class="contact-info-item">
+          <div class="contact-info-icon">📞</div>
+          <div>
+            <div class="contact-info-label">טלפון</div>
+            <div class="contact-info-value">050-000-0000</div>
+          </div>
+        </div>
+
+        <div class="contact-info-item">
+          <div class="contact-info-icon">💬</div>
+          <div>
+            <div class="contact-info-label">וואטסאפ</div>
+            <div class="contact-info-value">050-000-0001</div>
+          </div>
+        </div>
+
+        <div class="contact-info-item">
+          <div class="contact-info-icon">📧</div>
+          <div>
+            <div class="contact-info-label">אימייל</div>
+            <div class="contact-info-value">info@prowash.co.il</div>
+          </div>
+        </div>
+
+        <div class="contact-info-item">
+          <div class="contact-info-icon">📍</div>
+          <div>
+            <div class="contact-info-label">כתובת</div>
+            <div class="contact-info-value">רחוב הברזל 14, תל אביב</div>
+          </div>
+        </div>
+
+        <div class="contact-info-item">
+          <div class="contact-info-icon">📸</div>
+          <div>
+            <div class="contact-info-label">אינסטגרם</div>
+            <div class="contact-info-value">@prowash.il</div>
+          </div>
+        </div>
+
+        <div class="working-hours">
+          <div class="working-hours-title">שעות פעילות</div>
+          <div class="hours-row"><span class="day">ראשון — חמישי</span><span class="time">09:00 — 18:00</span></div>
+          <div class="hours-row"><span class="day">שישי</span><span class="time">09:00 — 14:00</span></div>
+          <div class="hours-row"><span class="day">שבת</span><span class="time">סגור</span></div>
+        </div>
+      </div>
+
+      <!-- QUICK CONTACT LINKS -->
+      <div style="margin-top:20px;display:flex;flex-direction:column;gap:12px">
+        <a href="#" class="btn btn-primary" style="justify-content:center;gap:12px">
+          <span>💬</span> שלח הודעת וואטסאפ
+        </a>
+        <a href="#" class="btn btn-outline" style="justify-content:center;gap:12px">
+          <span>📸</span> אינסטגרם שלנו
+        </a>
+      </div>
+    </div>
+
+    <!-- RIGHT: FORM -->
+    <div class="contact-form-box">
+      <div class="form-title">שלח לנו הודעה 📬</div>
+      <form id="contact-form" onsubmit="handleContactForm(event)">
+        <div class="form-grid">
+          <div class="form-group">
+            <label class="form-label">שם פרטי *</label>
+            <input type="text" class="form-input" placeholder="השם שלך..." required>
+          </div>
+          <div class="form-group">
+            <label class="form-label">שם משפחה *</label>
+            <input type="text" class="form-input" placeholder="שם משפחה..." required>
+          </div>
+          <div class="form-group">
+            <label class="form-label">טלפון *</label>
+            <input type="tel" class="form-input" placeholder="05X-XXX-XXXX" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label">אימייל</label>
+            <input type="email" class="form-input" placeholder="your@email.com">
+          </div>
+          <div class="form-group full">
+            <label class="form-label">סוג פנייה</label>
+            <select class="form-select">
+              <option value="">בחר נושא...</option>
+              <option>שאלה על מוצר</option>
+              <option>ייעוץ גלישה</option>
+              <option>בעיה בהזמנה</option>
+              <option>החזרת מוצר</option>
+              <option>שאלה על ציפוי קרמי</option>
+              <option>שיתוף פעולה / סיטונאות</option>
+              <option>אחר</option>
+            </select>
+          </div>
+          <div class="form-group full">
+            <label class="form-label">סוג הרכב (אופציונלי)</label>
+            <input type="text" class="form-input" placeholder="לדוג׳: BMW X5, Toyota Corolla...">
+          </div>
+          <div class="form-group full">
+            <label class="form-label">הודעה *</label>
+            <textarea class="form-textarea" placeholder="מה נוכל לעזור לך? כתוב הכל — כל שאלה חשובה לנו..." required></textarea>
+          </div>
+        </div>
+
+        <div style="display:flex;align-items:center;gap:12px;margin:20px 0 24px">
+          <input type="checkbox" id="consent" style="width:18px;height:18px;accent-color:var(--orange)">
+          <label for="consent" style="font-size:13px;color:var(--gray);cursor:pointer">אני מסכים/ה לקבל עדכונים ומבצעים מ-ProWash</label>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;font-size:17px;padding:16px">
+          שלח הודעה ←
+        </button>
+        <p style="text-align:center;font-size:13px;color:var(--gray);margin-top:12px">
+          ✓ עונים תוך שעה · ✓ לא מוכרים פרטים · ✓ ייעוץ חינם
+        </p>
+      </form>
+    </div>
+  </div>
+
+  <!-- MAP MOCK -->
+  <div class="map-box">
+    <div class="map-overlay"></div>
+    <div class="map-pin">
+      <div class="map-pin-icon">📍</div>
+      <div class="map-pin-text">ProWash Premium Car Care</div>
+      <div class="map-pin-sub">רחוב הברזל 14, תל אביב</div>
+    </div>
+  </div>
+</div>
+
+<!-- FAQ SECTION -->
+<section class="section" style="background:var(--dark)">
+  <div class="container">
+    <div class="text-center" style="margin-bottom:48px">
+      <div class="badge badge-orange" style="margin-bottom:16px">שאלות נפוצות</div>
+      <h2 class="section-title">שאלות <span class="text-orange">ותשובות</span></h2>
+    </div>
+    <div style="max-width:800px;margin:0 auto;display:flex;flex-direction:column;gap:16px" id="faq-list">
+      <!-- rendered by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo" style="margin-bottom:16px;display:inline-flex">
+          <div class="logo-icon">🚗</div>
+          <div class="logo-text">
+            <span class="logo-name">ProWash</span>
+            <span class="logo-sub">Premium Car Care</span>
+          </div>
+        </a>
+        <p class="footer-desc">מוצרי שטיפה פרמיום לרכב.</p>
+      </div>
+      <div>
+        <div class="footer-col-title">ניווט</div>
+        <div class="footer-links">
+          <a href="index.html">בית</a>
+          <a href="products.html">מוצרים</a>
+          <a href="about.html">אודות</a>
+          <a href="contact.html">צור קשר</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">מידע</div>
+        <div class="footer-links">
+          <a href="#">משלוחים</a>
+          <a href="#">החזרות</a>
+          <a href="#">שאלות נפוצות</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">צור קשר</div>
+        <div class="footer-contact-item"><span>📞</span><span>050-000-0000</span></div>
+        <div class="footer-contact-item"><span>📧</span><span>info@prowash.co.il</span></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 ProWash Premium Car Care</p>
+    </div>
+  </div>
+</footer>
+
+<!-- CART -->
+<div class="cart-overlay" id="cart-overlay"></div>
+<div class="cart-sidebar" id="cart-sidebar">
+  <div class="cart-header">
+    <div class="cart-title">🛒 עגלת קניות</div>
+    <button class="cart-close" id="cart-close">✕</button>
+  </div>
+  <div class="cart-items" id="cart-items"></div>
+  <div class="cart-footer">
+    <div class="cart-total">
+      <span class="cart-total-label">סה"כ:</span>
+      <span class="cart-total-price" id="cart-total">₪0</span>
+    </div>
+    <button class="btn btn-primary" style="width:100%;justify-content:center;font-size:17px;padding:16px" id="checkout-btn">מעבר לתשלום →</button>
+    <button class="btn btn-dark" style="width:100%;justify-content:center;margin-top:10px" onclick="closeCart()">המשך קנייה</button>
+  </div>
+</div>
+<div class="toast-container" id="toast-container"></div>
+
+<script src="js/products-data.js"></script>
+<script src="js/main.js"></script>
+<script>
+const FAQS = [
+  { q: "כמה זמן לוקח המשלוח?", a: "הזמנות שמבוצעות לפני השעה 14:00 יוצאות באותו יום. מגיע תוך 1-3 ימי עסקים לכל הארץ. ממרכז למרכז — לרוב יום אחד." },
+  { q: "האם המוצרים מקוריים?", a: "בהחלט. כל המוצרים מיובאים ישירות מהיצרן עם תעודות אמינות. אנחנו מייצגים רשמית את כל המותגים שאנחנו מוכרים." },
+  { q: "מה מדיניות ההחזרות?", a: "אחריות 30 יום מיום הקנייה. אם לא מרוצה, נחזיר את הכסף — ללא שאלות. יצור קשר, ונסדר הכל." },
+  { q: "האם אפשר לקבל ייעוץ לפני קנייה?", a: "בוודאי! ייעוץ מקצועי חינם — ב-WhatsApp, טלפון, ואינסטגרם. תספר לנו על הרכב ומה אתה מחפש, ונמליץ בדיוק מה מתאים." },
+  { q: "האם אתם מוכרים בסיטונאות למוסכים?", a: "כן! יש לנו מחירים מיוחדים למוסכים, מגלשים מקצועיים ורכישות בכמות. צור קשר ישיר לפרטים." },
+  { q: "מה ההבדל בין ציפוי קרמי לשעווה?", a: "שעווה מחזיקה 2-4 חודשים ומשמשת להברקה ובריחות מים. ציפוי קרמי 9H מחזיק 2-5 שנים, הגנה מלאה מ-UV ושריטות. לאחזקה שוטפת — שעווה. להגנה מלאה — ציפוי קרמי." },
+];
+
+document.getElementById('faq-list').innerHTML = FAQS.map((faq, i) => `
+  <div style="background:var(--card-bg);border:1px solid var(--border);border-radius:12px;overflow:hidden">
+    <div onclick="toggleFaq(${i})" style="padding:20px 24px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-size:16px;font-weight:700">
+      <span>${faq.q}</span>
+      <span id="faq-icon-${i}" style="color:var(--orange);font-size:20px;transition:transform 0.3s">+</span>
+    </div>
+    <div id="faq-body-${i}" style="max-height:0;overflow:hidden;transition:max-height 0.3s ease">
+      <div style="padding:0 24px 20px;color:var(--gray);font-size:15px;line-height:1.7;border-top:1px solid var(--border);padding-top:16px">${faq.a}</div>
+    </div>
+  </div>`).join('');
+
+function toggleFaq(i) {
+  const body = document.getElementById(`faq-body-${i}`);
+  const icon = document.getElementById(`faq-icon-${i}`);
+  const isOpen = body.style.maxHeight !== '0px' && body.style.maxHeight !== '';
+  body.style.maxHeight = isOpen ? '0px' : '300px';
+  icon.style.transform = isOpen ? '' : 'rotate(45deg)';
+}
+
+function handleContactForm(e) {
+  e.preventDefault();
+  showToast('ההודעה נשלחה בהצלחה! נחזור אליך תוך שעה 🎉', 'success');
+  e.target.reset();
+}
+</script>
+</body>
+</html>

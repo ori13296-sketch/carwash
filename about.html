@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>אודות | ProWash Premium Car Care</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚗</text></svg>">
+</head>
+<body>
+
+<!-- HEADER -->
+<header id="main-header">
+  <div class="container">
+    <nav>
+      <a href="index.html" class="logo">
+        <div class="logo-icon">🚗</div>
+        <div class="logo-text">
+          <span class="logo-name">ProWash</span>
+          <span class="logo-sub">Premium Car Care</span>
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">בית</a></li>
+        <li><a href="products.html">מוצרים</a></li>
+        <li><a href="about.html" class="active">אודות</a></li>
+        <li><a href="contact.html">צור קשר</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="cart-btn" id="open-cart">
+          <span>🛒</span><span>עגלה</span>
+          <span class="cart-count" style="display:none">0</span>
+        </button>
+        <a href="products.html" class="btn btn-primary" style="padding:10px 20px;font-size:14px">לחנות</a>
+        <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<div class="mobile-overlay" id="mobile-overlay"></div>
+<nav class="mobile-nav" id="mobile-nav">
+  <a href="index.html">🏠 בית</a>
+  <a href="products.html">🛍️ מוצרים</a>
+  <a href="about.html" class="active">ℹ️ אודות</a>
+  <a href="contact.html">📞 צור קשר</a>
+</nav>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="container">
+    <div class="badge badge-orange" style="margin-bottom:16px">הסיפור שלנו</div>
+    <h1>אנחנו <span class="text-orange">ProWash</span></h1>
+    <p>12 שנות ניסיון בעולם הגלישה המקצועית — ישר לתוך קופסה שלך</p>
+  </div>
+</div>
+
+<!-- STORY -->
+<section class="section" style="background:var(--black)">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-visual">
+        <div class="about-img-box">
+          <span style="position:relative;z-index:1;font-size:100px">🏆</span>
+        </div>
+        <div class="about-badge-float">
+          <div class="about-badge-num">2012</div>
+          <div class="about-badge-text">הוקמנו</div>
+        </div>
+      </div>
+      <div class="about-content">
+        <div class="badge badge-orange" style="margin-bottom:16px">מי אנחנו</div>
+        <h2 class="section-title" style="text-align:right">הכל התחיל במוסך<br><span class="text-orange">אחד קטן</span></h2>
+        <p>ב-2012, שני חובבי אוטומובילים עם תשוקה בלתי מתפשרת לרכב נקי הקימו את ProWash בתל אביב. היינו מתוסכלים מכך שהמוצרים הטובים ביותר בעולם לא היו זמינים לישראלים — אז הלכנו לקחת אותם בעצמנו.</p>
+        <p>היום אנחנו מייצגים רשמית את המותגים הגדולים בעולם הגלישה: Chemical Guys, Gyeon, Adam's, Meguiar's, Sonax ו-Koch Chemie. כל מוצר עבר בדיקה אישית על ידי הצוות שלנו.</p>
+        <p>יותר מ-4,800 לקוחות סומכים עלינו — ממגלשים מקצועיים ועד אנשים שפשוט רוצים שהרכב שלהם ייראה כמו יצא מהמוסך כל בוקר.</p>
+
+        <div class="about-points">
+          <div class="about-point">
+            <div class="about-point-icon">🌍</div>
+            <div>
+              <div class="about-point-title">ייבוא ישיר</div>
+              <div class="about-point-text">קונים ישירות מהיצרן — ללא מתווכים. מחיר הוגן, אמינות מלאה.</div>
+            </div>
+          </div>
+          <div class="about-point">
+            <div class="about-point-icon">🔬</div>
+            <div>
+              <div class="about-point-title">בדיקה אישית</div>
+              <div class="about-point-text">כל מוצר חדש נבדק ע"י הצוות שלנו על רכב אמיתי לפני שנכנס למלאי.</div>
+            </div>
+          </div>
+          <div class="about-point">
+            <div class="about-point-icon">📦</div>
+            <div>
+              <div class="about-point-title">אריזה קפדנית</div>
+              <div class="about-point-text">כל הזמנה נארזת בתשומת לב — מוצרי פרמיום מגיעים ראויים לשמם.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS SECTION -->
+<section class="section-sm" style="background:var(--dark)">
+  <div class="container">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:32px;text-align:center;padding:40px 0">
+      <div>
+        <div class="hero-stat-num" style="font-size:48px;color:var(--orange)" data-count="4800" data-suffix="+">4,800+</div>
+        <div style="color:var(--gray);font-size:15px;margin-top:4px">לקוחות מרוצים</div>
+      </div>
+      <div>
+        <div class="hero-stat-num" style="font-size:48px;color:var(--orange)">150+</div>
+        <div style="color:var(--gray);font-size:15px;margin-top:4px">מוצרים במלאי</div>
+      </div>
+      <div>
+        <div class="hero-stat-num" style="font-size:48px;color:var(--orange)">6</div>
+        <div style="color:var(--gray);font-size:15px;margin-top:4px">מותגים מיובאים</div>
+      </div>
+      <div>
+        <div class="hero-stat-num" style="font-size:48px;color:var(--orange)">12</div>
+        <div style="color:var(--gray);font-size:15px;margin-top:4px">שנות ניסיון</div>
+      </div>
+      <div>
+        <div class="hero-stat-num" style="font-size:48px;color:var(--orange)">4.9★</div>
+        <div style="color:var(--gray);font-size:15px;margin-top:4px">דירוג ממוצע</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="team-section">
+  <div class="container">
+    <div class="text-center" style="margin-bottom:48px">
+      <div class="badge badge-orange" style="margin-bottom:16px">הצוות שלנו</div>
+      <h2 class="section-title">האנשים <span class="text-orange">מאחורי</span> ProWash</h2>
+    </div>
+    <div class="team-grid">
+      <div class="team-card">
+        <div class="team-avatar">👨‍💼</div>
+        <div class="team-name">יואב כהן</div>
+        <div class="team-role">מייסד ומנכ"ל</div>
+        <div class="team-bio">12 שנות ניסיון בגלישה מקצועית. מביא את תשוקת הרכב לתוצאה מקצועית עבור כל לקוח.</div>
+      </div>
+      <div class="team-card">
+        <div class="team-avatar">👩‍🔬</div>
+        <div class="team-name">תמר לוי</div>
+        <div class="team-role">ראש צוות מוצרים</div>
+        <div class="team-bio">כימאית בהכשרה, מגלשת בתשוקה. אחראית על בחירת כל מוצר שנכנס למלאי.</div>
+      </div>
+      <div class="team-card">
+        <div class="team-avatar">👨‍🔧</div>
+        <div class="team-name">ניר שמואל</div>
+        <div class="team-role">מומחה ציפויים קרמיים</div>
+        <div class="team-bio">מוסמך Gyeon ו-Ceramic Pro. מדריך ראשי של סדנאות הציפוי שלנו.</div>
+      </div>
+      <div class="team-card">
+        <div class="team-avatar">👩‍💻</div>
+        <div class="team-name">שיר אבדי</div>
+        <div class="team-role">שירות לקוחות</div>
+        <div class="team-bio">חייכנית, מקצועית ויודעת הכל על מוצרים. שם אחד שכולם אוהבים לראות באינסטגרם.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VALUES -->
+<section class="section" style="background:var(--black)">
+  <div class="container">
+    <div class="text-center" style="margin-bottom:48px">
+      <div class="badge badge-orange" style="margin-bottom:16px">הערכים שלנו</div>
+      <h2 class="section-title">בנינו על <span class="text-orange">עקרונות</span></h2>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon">💎</div>
+        <div class="feature-title">איכות ללא פשרות</div>
+        <div class="feature-text">אנחנו לא מוכרים מה שלא היינו משתמשים בו בעצמנו. כל מוצר נבדק, כל שקל מוצדק.</div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🤝</div>
+        <div class="feature-title">שקיפות מלאה</div>
+        <div class="feature-text">מה שרשום על המוצר — זה מה שמקבלים. מקורות מאומתים, תוצאות אמיתיות, אחריות ברורה.</div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🌱</div>
+        <div class="feature-title">אחריות סביבתית</div>
+        <div class="feature-text">אנחנו מעדיפים מוצרים ביו-מתכלים ואריזות ממוחזרות. כי גם לסביבה מגיע שיטפחו אותה.</div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">📚</div>
+        <div class="feature-title">חינוך והדרכה</div>
+        <div class="feature-text">הלקוח שלנו יודע איך להשתמש במוצר בצורה הטובה ביותר. מדריכים, וידאו וסדנאות — חינם.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section" style="background:var(--dark)">
+  <div class="container">
+    <div class="banner">
+      <div>
+        <div class="banner-eyebrow">הצטרף לקהילה</div>
+        <div class="banner-title">מוכן להתחיל?</div>
+        <div class="banner-text">גלה את מגוון המוצרים שלנו ותן לרכב שלך את הטיפול שהוא ראוי לו.</div>
+      </div>
+      <div class="banner-cta">
+        <a href="products.html" class="btn btn-primary" style="font-size:16px;padding:16px 32px">לחנות ←</a>
+        <a href="contact.html" class="btn btn-outline" style="font-size:15px;padding:14px 28px">דבר איתנו</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo" style="margin-bottom:16px;display:inline-flex">
+          <div class="logo-icon">🚗</div>
+          <div class="logo-text">
+            <span class="logo-name">ProWash</span>
+            <span class="logo-sub">Premium Car Care</span>
+          </div>
+        </a>
+        <p class="footer-desc">12 שנות ניסיון בגלישה מקצועית — ישר לבית שלך.</p>
+      </div>
+      <div>
+        <div class="footer-col-title">ניווט</div>
+        <div class="footer-links">
+          <a href="index.html">בית</a>
+          <a href="products.html">מוצרים</a>
+          <a href="about.html">אודות</a>
+          <a href="contact.html">צור קשר</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">מידע</div>
+        <div class="footer-links">
+          <a href="#">משלוחים</a>
+          <a href="#">החזרות</a>
+          <a href="#">שאלות נפוצות</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">צור קשר</div>
+        <div class="footer-contact-item"><span>📞</span><span>050-000-0000</span></div>
+        <div class="footer-contact-item"><span>📧</span><span>info@prowash.co.il</span></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 ProWash Premium Car Care</p>
+    </div>
+  </div>
+</footer>
+
+<!-- CART -->
+<div class="cart-overlay" id="cart-overlay"></div>
+<div class="cart-sidebar" id="cart-sidebar">
+  <div class="cart-header">
+    <div class="cart-title">🛒 עגלת קניות</div>
+    <button class="cart-close" id="cart-close">✕</button>
+  </div>
+  <div class="cart-items" id="cart-items"></div>
+  <div class="cart-footer">
+    <div class="cart-total">
+      <span class="cart-total-label">סה"כ:</span>
+      <span class="cart-total-price" id="cart-total">₪0</span>
+    </div>
+    <button class="btn btn-primary" style="width:100%;justify-content:center;font-size:17px;padding:16px" id="checkout-btn">מעבר לתשלום →</button>
+    <button class="btn btn-dark" style="width:100%;justify-content:center;margin-top:10px" onclick="closeCart()">המשך קנייה</button>
+  </div>
+</div>
+<div class="toast-container" id="toast-container"></div>
+
+<script src="js/products-data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

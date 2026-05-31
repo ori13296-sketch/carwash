@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>מוצרי שטיפה לרכב פרימיום | Premium Car Wash</title>
+  <meta name="description" content="מוצרי שטיפה פרמיום לרכב — ציפויים קרמיים, שמפואים, פוליש, ואביזרים מקצועיים. איכות מוסכי פרמיום לידיים שלך.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚗</text></svg>">
+</head>
+<body>
+
+<!-- HEADER -->
+<header id="main-header">
+  <div class="container">
+    <nav>
+      <a href="index.html" class="logo">
+        <div class="logo-icon">🚗</div>
+        <div class="logo-text">
+          <span class="logo-name">ProWash</span>
+          <span class="logo-sub">Premium Car Care</span>
+        </div>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">בית</a></li>
+        <li><a href="products.html">מוצרים</a></li>
+        <li><a href="about.html">אודות</a></li>
+        <li><a href="contact.html">צור קשר</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="cart-btn" id="open-cart">
+          <span>🛒</span>
+          <span>עגלה</span>
+          <span class="cart-count" style="display:none">0</span>
+        </button>
+        <a href="products.html" class="btn btn-primary" style="padding:10px 20px;font-size:14px">קנה עכשיו</a>
+        <div class="hamburger" id="hamburger">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<!-- MOBILE NAV -->
+<div class="mobile-overlay" id="mobile-overlay"></div>
+<nav class="mobile-nav" id="mobile-nav">
+  <a href="index.html">🏠 בית</a>
+  <a href="products.html">🛍️ מוצרים</a>
+  <a href="about.html">ℹ️ אודות</a>
+  <a href="contact.html">📞 צור קשר</a>
+  <a href="products.html" class="btn btn-primary" style="margin-top:16px;justify-content:center">קנה עכשיו</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid-pattern"></div>
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-text">
+        <div class="hero-badge">
+          ★ מוצרי פרמיום מרחבי העולם
+        </div>
+        <h1>
+          הרכב שלך ראוי
+          <span>לטיפול מוסך.</span>
+          בלי מוסך.
+        </h1>
+        <p class="hero-desc">
+          ציפויים קרמיים, שמפואים מרוכזים, פוליש מקצועי וערכות מתנה. כל מה שצריך להפוך את הרכב שלך ליצירת אמנות — ישר מהסאלון.
+        </p>
+        <div class="hero-actions">
+          <a href="products.html" class="btn btn-primary" style="font-size:17px;padding:16px 36px">גלה את המוצרים ←</a>
+          <a href="about.html" class="btn btn-outline">מי אנחנו</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <div class="hero-stat-num" data-count="4800" data-suffix="+">0</div>
+            <div class="hero-stat-label">לקוחות מרוצים</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-num" data-count="150" data-suffix="+">0</div>
+            <div class="hero-stat-label">מוצרים במלאי</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-num" data-count="12">0</div>
+            <div class="hero-stat-label">שנות ניסיון</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-car-container">
+          <svg class="hero-car-svg" viewBox="0 0 600 350" xmlns="http://www.w3.org/2000/svg">
+            <!-- Car body shadow -->
+            <ellipse cx="300" cy="320" rx="240" ry="16" fill="rgba(255,107,0,0.2)" filter="blur(8px)"/>
+            <!-- Car body -->
+            <path d="M80 240 Q80 260 100 265 L500 265 Q520 260 520 240 L520 200 L480 200 Q460 150 380 130 L300 125 L220 130 Q140 150 120 200 L80 200 Z" fill="#1a1a1a" stroke="#333" stroke-width="2"/>
+            <!-- Roof -->
+            <path d="M180 200 Q200 155 240 140 L360 140 Q400 155 420 200 Z" fill="#222" stroke="#333" stroke-width="1.5"/>
+            <!-- Windows -->
+            <path d="M195 195 Q210 162 240 148 L300 148 L300 195 Z" fill="#0d2040" stroke="#ff6b00" stroke-width="1" opacity="0.9"/>
+            <path d="M305 148 L360 148 Q390 162 405 195 L305 195 Z" fill="#0d2040" stroke="#ff6b00" stroke-width="1" opacity="0.9"/>
+            <!-- Window divider -->
+            <rect x="299" y="148" width="3" height="47" fill="#ff6b00" opacity="0.6"/>
+            <!-- Orange accent line -->
+            <path d="M100 220 L500 220" stroke="#ff6b00" stroke-width="2.5" opacity="0.6"/>
+            <path d="M80 230 L90 220" stroke="#ff6b00" stroke-width="2" opacity="0.4"/>
+            <path d="M520 230 L510 220" stroke="#ff6b00" stroke-width="2" opacity="0.4"/>
+            <!-- Front grill -->
+            <rect x="480" y="225" width="40" height="25" rx="6" fill="#222" stroke="#ff6b00" stroke-width="1.5"/>
+            <rect x="485" y="230" width="30" height="4" rx="2" fill="#ff6b00" opacity="0.7"/>
+            <rect x="485" y="238" width="30" height="4" rx="2" fill="#ff6b00" opacity="0.4"/>
+            <!-- Front headlights -->
+            <path d="M478 210 Q492 205 510 210 L510 225 Q492 222 478 225 Z" fill="#fffde7" stroke="#ff6b00" stroke-width="1.5"/>
+            <path d="M478 210 Q492 205 510 210 L510 225 Q492 222 478 225 Z" fill="url(#headlight-grad)"/>
+            <defs>
+              <radialGradient id="headlight-grad" cx="50%" cy="50%">
+                <stop offset="0%" stop-color="#fffde7"/>
+                <stop offset="100%" stop-color="#fff8" stop-opacity="0.4"/>
+              </radialGradient>
+            </defs>
+            <!-- Rear lights -->
+            <rect x="80" y="210" width="36" height="22" rx="4" fill="#e74c3c" stroke="#c0392b" stroke-width="1.5" opacity="0.9"/>
+            <!-- Wheels -->
+            <circle cx="170" cy="265" r="42" fill="#1a1a1a" stroke="#333" stroke-width="3"/>
+            <circle cx="170" cy="265" r="32" fill="#111" stroke="#444" stroke-width="2"/>
+            <circle cx="170" cy="265" r="22" fill="#1a1a1a" stroke="#ff6b00" stroke-width="1.5" opacity="0.6"/>
+            <circle cx="170" cy="265" r="8" fill="#ff6b00" opacity="0.8"/>
+            <!-- Wheel spokes -->
+            <line x1="170" y1="243" x2="170" y2="233" stroke="#555" stroke-width="3" stroke-linecap="round"/>
+            <line x1="170" y1="287" x2="170" y2="297" stroke="#555" stroke-width="3" stroke-linecap="round"/>
+            <line x1="148" y1="265" x2="138" y2="265" stroke="#555" stroke-width="3" stroke-linecap="round"/>
+            <line x1="192" y1="265" x2="202" y2="265" stroke="#555" stroke-width="3" stroke-linecap="round"/>
+            <line x1="154" y1="249" x2="147" y2="242" stroke="#555" stroke-width="3" stroke-linecap="round"/>
+            <line x1="186" y1="281" x2="193" y2="288" stroke="#555" stroke-width="3" stroke-linecap="round"/>
+
+            <circle cx="430" cy="265" r="42" fill="#1a1a1a" stroke="#333" stroke-width="3"/>
+            <circle cx="430" cy="265" r="32" fill="#111" stroke="#444" stroke-width="2"/>
+            <circle cx="430" cy="265" r="22" fill="#1a1a1a" stroke="#ff6b00" stroke-width="1.5" opacity="0.6"/>
+            <circle cx="430" cy="265" r="8" fill="#ff6b00" opacity="0.8"/>
+            <line x1="430" y1="243" x2="430" y2="233" stroke="#555" stroke-width="3" stroke-linecap="round"/>
+            <line x1="430" y1="287" x2="430" y2="297" stroke="#555" stroke-width="3" stroke-linecap="round"/>
+            <line x1="408" y1="265" x2="398" y2="265" stroke="#555" stroke-width="3" stroke-linecap="round"/>
+            <line x1="452" y1="265" x2="462" y2="265" stroke="#555" stroke-width="3" stroke-linecap="round"/>
+            <line x1="414" y1="249" x2="407" y2="242" stroke="#555" stroke-width="3" stroke-linecap="round"/>
+            <line x1="446" y1="281" x2="453" y2="288" stroke="#555" stroke-width="3" stroke-linecap="round"/>
+            <!-- Water sparkle effects -->
+            <circle cx="250" cy="120" r="3" fill="#ff6b00" opacity="0.8"/>
+            <circle cx="350" cy="115" r="2" fill="#ff6b00" opacity="0.6"/>
+            <circle cx="200" cy="140" r="2" fill="#4fc3f7" opacity="0.7"/>
+            <circle cx="400" cy="130" r="2.5" fill="#4fc3f7" opacity="0.7"/>
+            <circle cx="300" cy="105" r="4" fill="#4fc3f7" opacity="0.5"/>
+          </svg>
+          <div class="hero-glow"></div>
+        </div>
+
+        <div class="floating-badge top-right">
+          <div class="floating-badge-icon">💎</div>
+          <div>
+            <div class="floating-badge-text">ציפוי קרמי 9H</div>
+            <div class="floating-badge-sub">הגנה 3 שנים</div>
+          </div>
+        </div>
+
+        <div class="floating-badge bottom-left">
+          <div class="floating-badge-icon">⭐</div>
+          <div>
+            <div class="floating-badge-text">4.9/5 דירוג</div>
+            <div class="floating-badge-sub">+4,800 ביקורות</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-strip">
+  <div class="marquee-inner">
+    <span>משלוח חינם מ-₪300</span>
+    <span>ציפוי קרמי 9H</span>
+    <span>מוצרים מיובאים</span>
+    <span>אחריות 30 יום</span>
+    <span>תמיכה מקצועית</span>
+    <span>החזרה חינם</span>
+    <span>איכות מוסך</span>
+    <span>משלוח חינם מ-₪300</span>
+    <span>ציפוי קרמי 9H</span>
+    <span>מוצרים מיובאים</span>
+    <span>אחריות 30 יום</span>
+    <span>תמיכה מקצועית</span>
+    <span>החזרה חינם</span>
+    <span>איכות מוסך</span>
+  </div>
+</div>
+
+<!-- CATEGORIES -->
+<section class="categories section">
+  <div class="container">
+    <div class="text-center" style="margin-bottom:48px">
+      <div class="badge badge-orange" style="margin-bottom:16px">קטגוריות</div>
+      <h2 class="section-title">קנה לפי <span class="text-orange">קטגוריה</span></h2>
+      <p class="section-subtitle">מכל סוג מוצר — מהמקצועי ביותר עד ערכת המתנה המושלמת</p>
+    </div>
+    <div class="cats-grid" id="cats-grid">
+      <!-- rendered by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED PRODUCTS -->
+<section class="products-section section">
+  <div class="container">
+    <div class="products-header">
+      <div>
+        <div class="badge badge-orange" style="margin-bottom:12px">המוצרים שלנו</div>
+        <h2 class="section-title">הנמכרים <span class="text-orange">ביותר</span></h2>
+      </div>
+      <div>
+        <div class="filter-tabs" id="filter-tabs">
+          <button class="filter-tab active" data-filter="all">הכל</button>
+          <button class="filter-tab" data-filter="shampoo">שמפואים</button>
+          <button class="filter-tab" data-filter="coating">ציפויים</button>
+          <button class="filter-tab" data-filter="polish">פוליש</button>
+          <button class="filter-tab" data-filter="kits">ערכות</button>
+        </div>
+      </div>
+    </div>
+    <div class="products-grid" id="products-grid">
+      <!-- rendered by JS -->
+    </div>
+    <div class="text-center" style="margin-top:48px">
+      <a href="products.html" class="btn btn-outline" style="font-size:16px;padding:16px 40px">כל המוצרים ←</a>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="why-us section">
+  <div class="container">
+    <div class="text-center" style="margin-bottom:48px">
+      <div class="badge badge-orange" style="margin-bottom:16px">למה אנחנו</div>
+      <h2 class="section-title">הסטנדרט של <span class="text-orange">פרמיום</span></h2>
+      <p class="section-subtitle">אנחנו לא מוכרים מוצר — אנחנו מוכרים תוצאה. הבטחה שהרכב שלך ייראה כמו חדש.</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon">💎</div>
+        <div class="feature-title">מוצרי אמת</div>
+        <div class="feature-text">אנחנו מייבאים רק ממותגים מוסמכים: Chemical Guys, Gyeon, Adam's, Meguiar's. ללא פשרות על איכות.</div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🎓</div>
+        <div class="feature-title">תמיכה מקצועית</div>
+        <div class="feature-text">צוות מגלשנים ומגלשניות מקצועיים זמינים לייעוץ חינם. WhatsApp, טלפון, ואינסטגרם.</div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🚀</div>
+        <div class="feature-title">משלוח מהיר</div>
+        <div class="feature-text">הזמנות לפני 14:00 — יוצאות באותו יום. מגיעות תוך 1-3 ימי עסקים לכל הארץ.</div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🔄</div>
+        <div class="feature-title">החזרה 30 יום</div>
+        <div class="feature-text">לא מרוצה? מחזירים ומחזירים לך כסף. ללא שאלות. אנחנו בטוחים במוצרים שלנו.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BANNER CTA -->
+<section class="section" style="background:var(--black)">
+  <div class="container">
+    <div class="banner">
+      <div>
+        <div class="banner-eyebrow">הצעה מוגבלת</div>
+        <div class="banner-title">ערכת <span class="text-orange">Deep Detail Pro</span><br>הכל בכל — 799 ₪</div>
+        <div class="banner-text">Clay bar + שמפו + ציפוי קרמי + פוליש + שעווה + ×10 מגבות + ג'ל צמיגים + תיק אחסון.</div>
+      </div>
+      <div class="banner-cta">
+        <div class="badge badge-sale" style="font-size:15px;padding:8px 20px">חיסכון של ₪300</div>
+        <a href="products.html" class="btn btn-primary" style="font-size:16px;padding:16px 32px">להזמנה עכשיו</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials section">
+  <div class="container">
+    <div class="text-center" style="margin-bottom:48px">
+      <div class="badge badge-orange" style="margin-bottom:16px">לקוחות מספרים</div>
+      <h2 class="section-title">מה <span class="text-orange">הם אמרו</span></h2>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <div class="t-header">
+          <div class="t-avatar" style="background:#e74c3c">ד</div>
+          <div>
+            <div class="t-name">דניאל ל.</div>
+            <div class="t-car">BMW M4 Competition</div>
+          </div>
+        </div>
+        <div class="t-stars">★★★★★</div>
+        <p class="t-text">הציפוי הקרמי Crystal Shield 9H שינה לי חיים. הרכב נראה כאילו יצא מהמוסך כל בוקר. המים מתגלגלים כמו כדורית שעווה. הרכישה הכי שווה שעשיתי לרכב.</p>
+        <div class="t-verified">✓ קנייה מאומתת</div>
+      </div>
+      <div class="testimonial-card">
+        <div class="t-header">
+          <div class="t-avatar" style="background:#27ae60">מ</div>
+          <div>
+            <div class="t-name">מאיה כ.</div>
+            <div class="t-car">Tesla Model 3</div>
+          </div>
+        </div>
+        <div class="t-stars">★★★★★</div>
+        <p class="t-text">קיבלתי את ערכת הפרמיום כמתנה לבעל. הוא כל שבוע שוטף את האוטו בשמפו ProWash ואומר שזה חווית ספא. הרכב נשאר נקי הרבה יותר זמן מפעם.</p>
+        <div class="t-verified">✓ קנייה מאומתת</div>
+      </div>
+      <div class="testimonial-card">
+        <div class="t-header">
+          <div class="t-avatar" style="background:#9b59b6">ר</div>
+          <div>
+            <div class="t-name">רון מ.</div>
+            <div class="t-car">Porsche 911 Carrera</div>
+          </div>
+        </div>
+        <div class="t-stars">★★★★★</div>
+        <p class="t-text">כמי שמחזיק Porsche, אני מאוד סלקטיבי לגבי מה שנוגע בצבע. מוצרי ProWash הם הדבר היחידי שאני סומך עליו. Clay bar + שעווה = מראה מושלם.</p>
+        <div class="t-verified">✓ קנייה מאומתת</div>
+      </div>
+      <div class="testimonial-card">
+        <div class="t-header">
+          <div class="t-avatar" style="background:#e67e22">ש</div>
+          <div>
+            <div class="t-name">שיר א.</div>
+            <div class="t-car">Audi A6</div>
+          </div>
+        </div>
+        <div class="t-stars">★★★★★</div>
+        <p class="t-text">המגבות המיקרופייבר הן פשוט מטורפות. 800GSM זה מרגיש כמו פרווה. אף פעם לא משאירות שריטות. הזמנתי עוד 2 חבילות.</p>
+        <div class="t-verified">✓ קנייה מאומתת</div>
+      </div>
+      <div class="testimonial-card">
+        <div class="t-header">
+          <div class="t-avatar" style="background:#3498db">נ</div>
+          <div>
+            <div class="t-name">ניר ו.</div>
+            <div class="t-car">מוסך פרטי</div>
+          </div>
+        </div>
+        <div class="t-stars">★★★★★</div>
+        <p class="t-text">אני מגלש מקצועי ומשתמש ב-ProWash לכל הלקוחות שלי. המוצרים מקצועיים, המשלוח מהיר, והתמיכה מצוינת. ממליץ בחום.</p>
+        <div class="t-verified">✓ מגלש מוסמך</div>
+      </div>
+      <div class="testimonial-card">
+        <div class="t-header">
+          <div class="t-avatar" style="background:#1abc9c">ת</div>
+          <div>
+            <div class="t-name">תמר ה.</div>
+            <div class="t-car">Mercedes GLE</div>
+          </div>
+        </div>
+        <div class="t-stars">★★★★★</div>
+        <p class="t-text">קניתי את מנקה הפנים ואת מרכך העור יחד. תוך שעה הפנים של ה-GLE נראו כמו חדש. הריח מדהים, התוצאה מדהימה. הזמנה חוזרת!</p>
+        <div class="t-verified">✓ קנייה מאומתת</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BRANDS -->
+<div class="brands">
+  <div class="container">
+    <p class="text-center" style="color:var(--gray);font-size:13px;text-transform:uppercase;letter-spacing:2px;margin-bottom:28px;font-weight:700">מותגים שאנחנו מייבאים ומפיצים</p>
+    <div class="brands-row">
+      <span class="brand-item">Chemical Guys</span>
+      <span class="brand-item">Gyeon</span>
+      <span class="brand-item">Meguiar's</span>
+      <span class="brand-item">Adam's</span>
+      <span class="brand-item">Sonax</span>
+      <span class="brand-item">Koch Chemie</span>
+    </div>
+  </div>
+</div>
+
+<!-- NEWSLETTER -->
+<section class="newsletter">
+  <div class="container">
+    <div class="newsletter-box">
+      <div class="badge badge-orange" style="margin-bottom:16px">הצטרף לקהילה</div>
+      <h2 class="section-title" style="position:relative">קבל <span class="text-orange">10% הנחה</span> עכשיו</h2>
+      <p class="section-subtitle" style="position:relative">הרשם לניוזלטר וקבל קוד הנחה, טיפים מקצועיים וסדנאות חינם — ישר לאימייל</p>
+      <form class="newsletter-form" id="newsletter-form" style="position:relative">
+        <input type="email" class="newsletter-input" placeholder="האימייל שלך..." required>
+        <button type="submit" class="btn btn-primary">הרשמה בחינם</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo" style="margin-bottom:16px;display:inline-flex">
+          <div class="logo-icon">🚗</div>
+          <div class="logo-text">
+            <span class="logo-name">ProWash</span>
+            <span class="logo-sub">Premium Car Care</span>
+          </div>
+        </a>
+        <p class="footer-desc">מוצרי שטיפה פרמיום לרכב. מייבאים ישירות מהמקור את הטוב ביותר שבעולם. לרכב שנראה כמו יצא מהמוסך — כל יום.</p>
+        <div class="social-links">
+          <div class="social-link" title="אינסטגרם">📸</div>
+          <div class="social-link" title="פייסבוק">👍</div>
+          <div class="social-link" title="טיקטוק">🎵</div>
+          <div class="social-link" title="וואטסאפ">💬</div>
+          <div class="social-link" title="יוטיוב">▶️</div>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">ניווט מהיר</div>
+        <div class="footer-links">
+          <a href="index.html">בית</a>
+          <a href="products.html">כל המוצרים</a>
+          <a href="products.html?cat=coating">ציפויים קרמיים</a>
+          <a href="products.html?cat=shampoo">שמפואים</a>
+          <a href="products.html?cat=kits">ערכות מתנה</a>
+          <a href="about.html">אודות</a>
+          <a href="contact.html">צור קשר</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">מידע</div>
+        <div class="footer-links">
+          <a href="#">מדיניות משלוחים</a>
+          <a href="#">מדיניות החזרות</a>
+          <a href="#">אחריות ותנאים</a>
+          <a href="#">שאלות נפוצות</a>
+          <a href="#">מדריכי שימוש</a>
+          <a href="#">בלוג מקצועי</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">צור קשר</div>
+        <div class="footer-contact-item"><span>📍</span><span>תל אביב, ישראל</span></div>
+        <div class="footer-contact-item"><span>📞</span><span>050-000-0000</span></div>
+        <div class="footer-contact-item"><span>📧</span><span>info@prowash.co.il</span></div>
+        <div class="footer-contact-item"><span>⏰</span><span>א'-ה' 9:00–18:00</span></div>
+        <div style="margin-top:20px">
+          <a href="products.html" class="btn btn-primary" style="width:100%;justify-content:center">לחנות</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 ProWash Premium Car Care. כל הזכויות שמורות.</p>
+      <div class="footer-bottom-links">
+        <a href="#">פרטיות</a>
+        <a href="#">תנאי שימוש</a>
+        <a href="#">נגישות</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- CART SIDEBAR -->
+<div class="cart-overlay" id="cart-overlay"></div>
+<div class="cart-sidebar" id="cart-sidebar">
+  <div class="cart-header">
+    <div class="cart-title">🛒 עגלת קניות</div>
+    <button class="cart-close" id="cart-close">✕</button>
+  </div>
+  <div class="cart-items" id="cart-items"></div>
+  <div class="cart-footer">
+    <div class="cart-total">
+      <span class="cart-total-label">סה"כ לתשלום:</span>
+      <span class="cart-total-price" id="cart-total">₪0</span>
+    </div>
+    <button class="btn btn-primary" style="width:100%;justify-content:center;font-size:17px;padding:16px" id="checkout-btn">מעבר לתשלום →</button>
+    <button class="btn btn-dark" style="width:100%;justify-content:center;margin-top:10px" onclick="closeCart()">המשך קנייה</button>
+  </div>
+</div>
+
+<!-- TOAST -->
+<div class="toast-container" id="toast-container"></div>
+
+<script src="js/products-data.js"></script>
+<script src="js/main.js"></script>
+<script>
+  // Render categories
+  document.getElementById('cats-grid').innerHTML = CATEGORIES.slice(1).map(c => `
+    <a href="products.html?cat=${c.id}" class="cat-card">
+      <div class="cat-icon">${c.emoji}</div>
+      <div class="cat-name">${c.name}</div>
+      <div class="cat-count">${c.count} מוצרים</div>
+    </a>`).join('');
+
+  // Render products (first 8)
+  const grid = document.getElementById('products-grid');
+  grid.innerHTML = PRODUCTS.slice(0, 8).map(renderProductCard).join('');
+
+  // Filter tabs
+  document.getElementById('filter-tabs').addEventListener('click', e => {
+    const tab = e.target.closest('.filter-tab');
+    if (!tab) return;
+    document.querySelectorAll('.filter-tab').forEach(t => t.classList.remove('active'));
+    tab.classList.add('active');
+    const filter = tab.dataset.filter;
+    const filtered = filter === 'all' ? PRODUCTS.slice(0, 8) : PRODUCTS.filter(p => p.category === filter);
+    grid.innerHTML = filtered.map(renderProductCard).join('');
+    initAnimations();
+  });
+</script>
+</body>
+</html>
